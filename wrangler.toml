@@ -1,0 +1,12 @@
+name = "vehicle-dashboard"
+main = "src/index.js"
+compatibility_date = "2026-07-31"
+
+routes = [
+  { pattern = "bus.sishirneupane.com.np", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "vehicle_data"
+database_id = "b97d6440-8292-4a96-a8f7-7e94ab1e5444"

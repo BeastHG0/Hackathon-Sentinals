@@ -1,0 +1,139 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Wrangler / Cloudflare
+.wrangler/
+dist/
+build/
+.dev.vars
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# Build outputs
+build/
+dist/
+out/
+*.tgz
+
+# Testing
+coverage/
+.nyc_output/
+
+# Misc
+*.tmp
+*.temp
+.cache
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+
+# Terraform (if using)
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Python (if you have python-client folder)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+python-client/*.pyc
+python-client/__pycache__/
+
+# ESP32 / Arduino (if you have hardware code)
+*.ino
+*.pde
+*.cpp
+*.h
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.d
+
+# Secrets
+*.secret
+*.key
+*.pem
+*.crt
+*.csr
+*.priv
+*.pub
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+*.rej
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.swp
+*.swo
+
+# IDE specific
+.vscode/
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Coverage directories
+coverage/
+.nyc_output/
+
+# D1 database exports
+*.sql
+dump-*.sql
+backup-*.sql
